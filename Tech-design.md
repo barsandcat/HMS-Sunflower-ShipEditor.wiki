@@ -3,3 +3,13 @@ Since mouse has to have several states: selection mode, area selection mode, pai
 We can use UINTERFACE for that base state class.
 
 We can store current state as variable in blueprint, pass events in blueprint to  current state, and have a return value of new state.
+
+Well we need to separate mouse press mouse hold and mouse release as inputs. In case of selection mode, when we click on placed element we should not select it immideatly, instead we need to wait for - if user holds, than we grab it. If user moves mouse that we box select stuff... I.e. we actually select stuff on mouse release. That means that parts can be highlighted but not yet selected selected.
+
+What that means, is that we need to store if we had mouse pressed - to store intital coordinates for box selection and e.t.c.
+
+Should we have a separate state instead? Selection - mouse clicked? Selection mouse clicked over part? What about case when user pans using keyboard while holding mouse?
+
+If go down full - then we need states: mouse selection -> mouse selection hold -> mouse grab | mouse selection
+
+What should be state object, and what can be just a variable in that state? In prefect world state is constant. 
