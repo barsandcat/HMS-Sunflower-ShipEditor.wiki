@@ -30,4 +30,6 @@ Well, we can have wrap each change to the ship design as an command object that 
 
 So, undo and command patter are separate from edit state. But edit state finally creates those commands. 
 
+If mouse click is not input, but action is an input, the select part should be an action? But select part is triggered by click on a button in ui, how come ti will be an action? Arent actions in unreal limited in context to what you press?
+
 
