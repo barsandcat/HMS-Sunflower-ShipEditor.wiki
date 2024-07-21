@@ -24,4 +24,4 @@ How would drag and drop would work with controller?
 
 Ha! Here it is - we need to focus on objective - it is not about drag and drop, it tweaking placed element position - instead of going full cycle - delete, select, paint, escape - we shorten it to drag and drop.
 
-Should we have and undo?? Does KSP has undo?
+Should we have and undo?? Does KSP has undo? Yeaaa it does. Start of drag  is recorded as state you can return to, which is kind of lame. And there is redo.
