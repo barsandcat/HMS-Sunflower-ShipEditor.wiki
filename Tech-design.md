@@ -30,9 +30,33 @@ Well, we can have wrap each change to the ship design as an command object that 
 
 So, undo and command patter are separate from edit state. But edit state finally creates those commands. 
 
-If mouse click is not input, but action is an input, the select part should be an action? But select part is triggered by click on a button in ui, how come ti will be an action? Arent actions in unreal limited in context to what you press?
+If mouse click is not input, but action is an input, the select part should be an action? But select part is triggered by click on a button in ui, how come ti will be an action? Aren't actions in unreal limited in context to what you press?
 
 Well actually actions in UE have a trigger state, and can represent start, ongoing and finish events, i.e. directly map to specific inputs just under different name!
+
+How do we implement controller support in editor? If we just have cursor, and then panel to click on - that will just like mouse, but it is lame. Better will be some kind of popup menu to select stuff instead of moving your cursor to panel.
+
+I.e. cursor state is kind of separate from edit state.
+
+Can we wrap cursor state in UE input actions? Would be great.
+
+I.e. for controller only we will have input action to open up selection wheel.
+
+For mouse we will have click\hold\release actions, but their state will be processed by separate class that will server as input to edit state FSM?
+
+Should be this mouse state be encapsulated inside edit state? That will mean that edit state is aware of mouse, should we avoid that? On plus side, that state is relevant to selection mode only?
+
+So we have 3 options:
+Mouse hold state is
+ * separate from edit state
+ * encapsulated in the edit state
+ * represented by multiple edit states
+
+Well only first one makes sense - because other wise it implies that you can mix inputs should handle that, which is not true.
+
+Right angle to look at this is not form FSM point of view but from state - point of view. Edit state is clearly separate - you should not mix it is mouse state.
+
+How should the interact then? FSMs are kind of black boxes. Well actually edit state should not affect mouse state at all, and mouse state should affect edit state via standart iterface. And that interface would not include enchanced input actions - they actually more for key binding\remmaping than anything else.
 
 
 
