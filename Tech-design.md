@@ -28,4 +28,6 @@ Should we have and undo?? Does KSP has undo? Yeaaa it does. Start of drag  is re
 
 Well, we can have wrap each change to the ship design as an command object that can both be applied and undone. Like really simple - add object, remove object, and crucially - move object, so you can undo your drag and drop in one go, unlike the KSP )
 
+So, undo and command patter are separate from edit state. But edit state finally creates those commands. 
+
 
