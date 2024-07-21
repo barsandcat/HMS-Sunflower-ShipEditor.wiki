@@ -12,4 +12,6 @@ Should we have a separate state instead? Selection - mouse clicked? Selection mo
 
 If go down full - then we need states: mouse selection -> mouse selection hold -> mouse grab | mouse selection
 
-What should be state object, and what can be just a variable in that state? In prefect world state is constant. 
+What should be state object, and what can be just a variable in that state? In prefect world state is constant.
+
+What is the state name we are talking about? User input context? Input state? Editor input state? Editor state? Edit state? State vs mode? State.
