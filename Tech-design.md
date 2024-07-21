@@ -60,6 +60,8 @@ How should the interact then? FSMs are kind of black boxes. Well actually edit s
 
 Why i can not return interface from within functions in that interface? TScriptInterface is the answer.
 
+How do you handle input without an pawn?
+
 
 
 
