@@ -19,3 +19,9 @@ What is the state name we are talking about? User input context? Input state? Ed
 Wait, we need to accommodate controller support, use enhanced input - i.e. in edit state input should not  be "mouse click" but some form of input action!
 
 May be some state can be left out - like hold? Or more specifically it should NOT, because just like "mouse" - "hold" is too specific!
+
+How would drag and drop would work with controller?
+
+Ha! Here it is - we need to focus on objective - it is not about drag and drop, it tweaking placed element position - instead of going full cycle - delete, select, paint, escape - we shorten it to drag and drop.
+
+Should we have and undo?? Does KSP has undo?
