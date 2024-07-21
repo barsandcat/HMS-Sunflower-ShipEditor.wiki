@@ -58,5 +58,6 @@ Right angle to look at this is not form FSM point of view but from state - point
 
 How should the interact then? FSMs are kind of black boxes. Well actually edit state should not affect mouse state at all, and mouse state should affect edit state via standart iterface. And that interface would not include enchanced input actions - they actually more for key binding\remmaping than anything else.
 
+Why i can not return interface from within functions in that interface?
 
 
