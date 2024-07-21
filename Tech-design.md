@@ -32,4 +32,7 @@ So, undo and command patter are separate from edit state. But edit state finally
 
 If mouse click is not input, but action is an input, the select part should be an action? But select part is triggered by click on a button in ui, how come ti will be an action? Arent actions in unreal limited in context to what you press?
 
+Well actually actions in UE have a trigger state, and can represent start, ongoing and finish events, i.e. directly map to specific inputs just under different name!
+
+
 
