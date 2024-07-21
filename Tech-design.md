@@ -14,4 +14,8 @@ If go down full - then we need states: mouse selection -> mouse selection hold -
 
 What should be state object, and what can be just a variable in that state? In prefect world state is constant.
 
+Wait, we need to accommodate controller support, use enhanced input - i.e. in edit state input should not  be "mouse click" but some form of input action!
+
+May be some state can be left out - like hold? 
+
 What is the state name we are talking about? User input context? Input state? Editor input state? Editor state? Edit state? State vs mode? State.
