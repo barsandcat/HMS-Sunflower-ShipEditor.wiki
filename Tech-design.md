@@ -89,7 +89,7 @@ Slate is a completely custom and platform agnostic user interface framework
 Than what the hell is UMG?
 UMG supports blueprints and uses slate under hood. Slate is C++ only.
 
-CurrentMouseCursor should work.
+CurrentMouseCursor should work. But it does not exactly, after pressing on button I need another click on field to actually show cursor? Why?
 
 
 
