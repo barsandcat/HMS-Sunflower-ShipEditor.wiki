@@ -66,7 +66,18 @@ Edit state is part of game mode - so that is why interface functions are on game
 
 Player controller handles input - so that is where mouse state should be.
 
-How do we change mouse state?
+How do we change mouse state? 
+
+EMouseCursor::Type
+
+Looks like there is variable in player controller of this type: TEnumAsByte<EMouseCursor::Type> CurrentMouseCursor;
+
+UGameViewportClient polls this variable: UGameViewportClient::GetCursor - dead end?
+
+UMG stands for Unreal Motion Graphics - Unreals UI library. 
+
+FUMGDragDropOp - apparently there is some kind of support for drag and drop?
+
 
 
 
