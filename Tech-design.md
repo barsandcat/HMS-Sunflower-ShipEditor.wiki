@@ -78,6 +78,18 @@ UMG stands for Unreal Motion Graphics - Unreals UI library.
 
 FUMGDragDropOp - apparently there is some kind of support for drag and drop?
 
+	// If the viewport isn't active or the console is active we don't want to override the cursor
+	if (!FSlateApplication::Get().IsActive())
+	{
+		return EMouseCursor::Default;
+	}
+
+What it FSlateApplication?
+Slate is a completely custom and platform agnostic user interface framework
+Than what the hell is UMG?
+UMG supports blueprints and uses slate under hood. Slate is C++ only.
+
+CurrentMouseCursor should work.
 
 
 
