@@ -66,6 +66,8 @@ Edit state is part of game mode - so that is why interface functions are on game
 
 Player controller handles input - so that is where mouse state should be.
 
+How do we change mouse state?
+
 
 
 
