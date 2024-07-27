@@ -64,6 +64,8 @@ How do you handle input without an pawn? Well pawn is not necessary, you always 
 
 Edit state is part of game mode - so that is why interface functions are on game mode graph.
 
+Player controller handles input - so that is where mouse state should be.
+
 
 
 
