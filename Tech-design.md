@@ -62,6 +62,8 @@ Why i can not return interface from within functions in that interface? TScriptI
 
 How do you handle input without an pawn? Well pawn is not necessary, you always have player and player input.
 
+Edit state is part of game mode - so that is why interface functions are on game mode graph.
+
 
 
 
