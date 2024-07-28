@@ -89,7 +89,7 @@ Slate is a completely custom and platform agnostic user interface framework
 Than what the hell is UMG?
 UMG supports blueprints and uses slate under hood. Slate is C++ only.
 
-CurrentMouseCursor should work. But it does not exactly, after pressing on button I need another click on field to actually show cursor? Why?
+CurrentMouseCursor should work. But it does not. Exactly, after pressing on button I need another click on field to actually show cursor? Why?
 
 * FSlateUser::UpdateCursor
   * FSlateUser::QueryCursor
@@ -105,8 +105,9 @@ There is mouse capture by player controller - basically to move camera instead o
 
 Then then there is mouse capture by game window itself, and lock (constraining mouse to game window).
 
-
-
+To investigate: 
+* Set viewport mouse capture mode
+* Set ignore look input
 
 
 
