@@ -105,9 +105,6 @@ There is mouse capture by player controller - basically to move camera instead o
 
 Then then there is mouse capture by game window itself, and lock (constraining mouse to game window).
 
-To investigate: 
-* Set viewport mouse capture mode
-
 * Set ignore look input
 AController::SetIgnoreLookInput(bool bNewLookInput);
 Seems very dumb in its implementation. Prevents changing FRotator RotationInput; It does not care actually was it mouse or anything else.
@@ -118,6 +115,147 @@ Well they use BP to pass IA_Look (bound to a mouse) into APawn:(Why?):AddControl
 
 So now question is, how Enhanced Input caputres the mouse?
 
+
+* SetViewportMouseCaptureMode
+
+Utilitarian function:
+
+UGameplayStatics::SetViewportMouseCaptureMode(const UObject* WorldContextObject, const EMouseCaptureMode MouseCaptureMode)
+
+This enums are placed near and are near in project settings!
+UENUM()
+enum class EMouseCaptureMode : uint8
+{
+	/** Do not capture the mouse at all */
+	NoCapture,
+	/** Capture the mouse permanently when the viewport is clicked, and consume the initial mouse down that caused the capture so it isn't processed by player input */
+	CapturePermanently,
+	/** Capture the mouse permanently when the viewport is clicked, and allow player input to process the mouse down that caused the capture */
+	CapturePermanently_IncludingInitialMouseDown,
+	/** Capture the mouse during a mouse down, releases on mouse up */
+	CaptureDuringMouseDown,
+	/** Capture only when the right mouse button is down, not any of the other mouse buttons */
+	CaptureDuringRightMouseDown,
+};
+
+UENUM()
+enum class EMouseLockMode : uint8
+{
+	/** Do not lock the mouse cursor to the viewport */
+	DoNotLock,
+	/** Only lock the mouse cursor to the viewport when the mouse is captured */
+	LockOnCapture,
+	/** Always lock the mouse cursor to the viewport */
+	LockAlways,
+	/** Lock the cursor if we're in fullscreen */
+	LockInFullscreen,
+};
+
+World->GetGameViewport()->SetMouseCaptureMode(MouseCaptureMode)
+
+So what it is actually a UGameViewportClient?
+
+/**
+ * A game viewport (FViewport) is a high-level abstract interface for the
+ * platform specific rendering, audio, and input subsystems.
+ * GameViewportClient is the engine's interface to a game viewport.
+ * Exactly one GameViewportClient is created for each instance of the game.  The
+ * only case (so far) where you might have a single instance of Engine, but
+ * multiple instances of the game (and thus multiple GameViewportClients) is when
+ * you have more than one PIE window running.
+ *
+ * Responsibilities:
+ * propagating input events to the global interactions list
+ *
+ * @see UGameViewportClient
+ */
+
+From where to where it propagates "input events"?
+
+From 
+
+bool UGameViewportClient::InputKey(const FInputKeyEventArgs& InEventArgs)
+
+to
+
+Maybe some how to bool UEnhancedPlayerInput::InputKey(const FInputKeyParams& Params)??
+
+
+FSceneViewport::OnKeyDown -> ViewportClient::InputKey
+
+Well GameViewportClient creates and manages FSceneViewport - "A viewport for use with Slate SViewport widgets."
+
+
+UEnhancedPlayerInput::InputKey - lets trace it
+
+FWindowsApplication::ProcessDeferredMessage(const FDeferredWindowsMessage & DeferredMessage) 
+FSlateApplication::OnMouseDown(const TSharedPtr<FGenericWindow,1> & PlatformWindow, const EMouseButtons::Type Button, const UE::Math::TVector2<double> CursorPos)
+FSlateApplication::ProcessMouseButtonDownEvent(const TSharedPtr<FGenericWindow,1> & PlatformWindow, const FPointerEvent & MouseEvent)
+FSlateApplication::RoutePointerDownEvent
+SViewport::OnMouseButtonDown(const FGeometry & MyGeometry, const FPointerEvent & MouseEvent)
+FSceneViewport::OnMouseButtonDown(const FGeometry & InGeometry, const FPointerEvent & InMouseEvent) 
+UGameViewportClient::InputKey(const FInputKeyEventArgs & InEventArgs)
+APlayerController::InputKey(const FInputKeyParams & Params)
+UEnhancedPlayerInput::InputKey(const FInputKeyParams & Params)
+
+
+Wtf is this
+
+         // Input preprocessors get the first chance at the input
+	if (InputPreProcessors.HandleMouseButtonDownEvent(*this, MouseEvent))
+	{
+		return true;
+	}
+
+Slate does this shit: RouteEvent 
+
+	/**
+	 * Route an event along a focus path (as opposed to PointerPath)
+	 *
+	 * Focus paths are used focus devices.(e.g. Keyboard or Game Pads)
+	 * Focus paths change when the user navigates focus (e.g. Tab or
+	 * Shift Tab, clicks on a focusable widget, or navigation with keyboard/game pad.)
+	 */
+
+In the end it just feed event to widget which is view port (kind of backward isn't it?)
+
+FSceneViewport::OnMouseButtonDown - here is where capture mode is actually used!
+
+So what actually "capture" buy view port means?
+
+Is it it?
+
+
+/**
+ * A Reply is something that a Slate event returns to the system to notify it about certain aspect of how an event was handled.
+ * For example, a widget may handle an OnMouseDown event by asking the system to give mouse capture to a specific Widget.
+ * To do this, return FReply::CaptureMouse( NewMouseCapture ).
+ */
+class FReply
+
+	/** An event should return a FReply::Handled().CaptureMouse( SomeWidget ) as a means of asking the system to forward all mouse events to SomeWidget */
+	FReply& CaptureMouse( TSharedRef<SWidget> InMouseCaptor )
+
+	/** An event should return FReply::Handled().SetUserFocus( SomeWidget ) as a means of asking the system to set users focus to the provided widget*/
+	SLATECORE_API FReply& SetUserFocus(TSharedRef<SWidget> GiveMeFocus, EFocusCause ReasonFocusIsChanging = EFocusCause::SetDirectly, bool bInAllUsers = false);
+	/**
+	 * An event should return FReply::Handled().LockMouseToWidget( SomeWidget ) as a means of asking the system to 
+	 * Lock the mouse so it cannot move out of the bounds of the widget.
+	 */
+	FReply& LockMouseToWidget( TSharedRef<SWidget> InWidget )
+
+LOL. Those comments are useless!
+
+FSlateApplication::ProcessReply handles it looks like! Who calls it? It is in this Route thing.
+
+Ok, Focus, Capture are actually operations of SlateUser!
+For capture SlateUser has this structure PointerCaptorPathsByIndex. WTF! Why it is this complex?
+
+/** Returns the unique identifier of the pointer (e.g., finger index) */ Maybe because it actually works with VR input as well?
+
+Seems like caputre is a extra state tracking what widgets currently interact with mouse? Well it has to do with all that Route shit.
+
+https://www.exportgeometry.com/blog/input-routing-deep-dive
 
 
 
