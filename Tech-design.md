@@ -257,6 +257,14 @@ Seems like caputre is a extra state tracking what widgets currently interact wit
 
 https://www.exportgeometry.com/blog/input-routing-deep-dive
 
+So Input:
+
+OS -> Slate -> Viewport -> PlayerController -> EnchancedInput.
+
+This still does not explains why we have different mouse cursor??
+
+What about stand alone launch?
+
 
 
 
