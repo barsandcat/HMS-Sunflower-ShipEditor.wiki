@@ -267,6 +267,13 @@ What about stand alone launch?
 
 Well it is even worse, on top of existing problem with extra mouse click to show cursor, you have it in some shit resolution! And with off set!
 
+Hmm, what if this cursor overrides are just there to be override them, not turn them of or on. More specifically they are used by slate widgets internally, and if you build your ingame ui on them (and you do) you may run into them. We had that on the start: set variable Cursor on the widget
+
+	UE_DEPRECATED(5.1, "Direct access to Cursor is deprecated. Please use the getter or setter.")
+	/** The cursor to show when the mouse is over the widget */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Getter, Setter, BlueprintSetter="SetCursor", Category="Behavior", AdvancedDisplay, meta = (editcondition = "bOverride_Cursor"))
+	TEnumAsByte<EMouseCursor::Type> Cursor;
+
 
 
 
