@@ -265,6 +265,8 @@ This still does not explains why we have different mouse cursor??
 
 What about stand alone launch?
 
+Well it is even worse, on top of existing problem with extra mouse click to show cursor, you have it in some shit resolution! And with off set!
+
 
 
 
