@@ -107,8 +107,13 @@ Then then there is mouse capture by game window itself, and lock (constraining m
 
 To investigate: 
 * Set viewport mouse capture mode
-* Set ignore look input
 
+* Set ignore look input
+AController::SetIgnoreLookInput(bool bNewLookInput);
+Seems very dumb in its implementation. Prevents changing FRotator RotationInput; It does not care actually was it mouse or anything else.
+I.e. player controller does not capture mouse. It hides it and uses it for its RotationInput.
+
+How enchanced input causes RotationInput to change?
 
 
 
