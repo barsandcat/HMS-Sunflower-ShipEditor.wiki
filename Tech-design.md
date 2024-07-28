@@ -114,6 +114,9 @@ Seems very dumb in its implementation. Prevents changing FRotator RotationInput;
 I.e. player controller does not capture mouse. It hides it and uses it for its RotationInput.
 
 How enchanced input causes RotationInput to change?
+Well they use BP to pass IA_Look (bound to a mouse) into APawn:(Why?):AddControllerYawInput() -> PC->AddYawInput() -> IsIgnoreLookInput().
+
+So now question is, how Enhanced Input caputres the mouse?
 
 
 
