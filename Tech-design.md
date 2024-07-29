@@ -274,6 +274,7 @@ Hmm, what if this cursor overrides are just there to be override them, not turn 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Getter, Setter, BlueprintSetter="SetCursor", Category="Behavior", AdvancedDisplay, meta = (editcondition = "bOverride_Cursor"))
 	TEnumAsByte<EMouseCursor::Type> Cursor;
 
+Or we just need to manipulate current cursor image only. Will this work?
 
 
 
