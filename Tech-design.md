@@ -130,3 +130,11 @@ Yep game mode has a field for hud class. Make sens, but what does not - its just
 Who actually normally controls UI widgets? Viewport, because we add stuff to it?
 
 What about "windows" showing and hiding, spawning? Looks like same shit - create widget add it to Viewport - and be done with it.
+
+How work with UMG layouts https://www.youtube.com/watch?v=kTg2Le6QwrQ
+
+When you create widget you need to pass in owning player. Why? What for? Does player can list all its widgets?
+
+Ok, what that shit with child \ parent widgets? Well slate does that shit, so it must be reflection. But what it is useful for in game?
+
+
