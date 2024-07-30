@@ -123,4 +123,10 @@ Hmm, what if this cursor overrides are just there to be override them, not turn 
 
 Indeed we just need to manipulate current cursor image only.
 
-Bind mouse to edit state.
+Bind mouse to edit state. State has to change cursor. Who has to store cursor widgets? HUD? Can you extend HUD class? Is it there? Or can you access it?
+
+Yep game mode has a field for hud class. Make sens, but what does not - its just like game mode a logic class, nothing to do with UMG.
+
+Who actually normally controls UI widgets? Viewport, because we add stuff to it?
+
+What about "windows" showing and hiding, spawning? 
