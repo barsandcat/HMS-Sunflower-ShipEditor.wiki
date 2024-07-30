@@ -129,4 +129,4 @@ Yep game mode has a field for hud class. Make sens, but what does not - its just
 
 Who actually normally controls UI widgets? Viewport, because we add stuff to it?
 
-What about "windows" showing and hiding, spawning? 
+What about "windows" showing and hiding, spawning? Looks like same shit - create widget add it to Viewport - and be done with it.
