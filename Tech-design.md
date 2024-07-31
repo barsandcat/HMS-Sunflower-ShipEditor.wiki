@@ -133,8 +133,16 @@ What about "windows" showing and hiding, spawning? Looks like same shit - create
 
 How work with UMG layouts https://www.youtube.com/watch?v=kTg2Le6QwrQ
 
-When you create widget you need to pass in owning player. Why? What for? Does player can list all its widgets?
 
 Ok, what that shit with child \ parent widgets? Well slate does that shit, so it must be reflection. But what it is useful for in game?
+
+When you create widget you need to pass in owning player. Why? What for? Does player can list all its widgets?
+static_assert(TIsDerivedFrom<TPointedToType<OwnerType>, UWidget>::IsDerived
+		|| TIsDerivedFrom<TPointedToType<OwnerType>, UWidgetTree>::IsDerived
+		|| TIsDerivedFrom<TPointedToType<OwnerType>, APlayerController>::IsDerived
+		|| TIsDerivedFrom<TPointedToType<OwnerType>, UGameInstance>::IsDerived
+		|| TIsDerivedFrom<TPointedToType<OwnerType>, UWorld>::IsDerived, "The given OwningObject is not of a supported type for use with CreateWidget.");
+
+Well it does not have to be player. Do objects have buitin storage for widgets??? Well UObject has outer interface - sort of like parent link?
 
 
