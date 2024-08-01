@@ -145,4 +145,6 @@ static_assert(TIsDerivedFrom<TPointedToType<OwnerType>, UWidget>::IsDerived
 
 Well it does not have to be player. Do objects have buitin storage for widgets??? Well UObject has outer interface - sort of like parent link?
 
+https://joyrok.com/UMG-Layouts-Tips-and-Tricks
+
 
