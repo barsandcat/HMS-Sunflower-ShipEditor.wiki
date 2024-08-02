@@ -159,6 +159,9 @@ Common UI injects itself into input chain very high up - at CommonGameViewportCl
 Well there is a way since 5.2 to marry them together.
 Despite Common UI being higher that enchanced input, they do allow you to create IMC that is then used by common UI. Its fucking cumbersome, but may be usable enough (after all there is limited ammount of actions you need in game, so pain will be limited).
 
+Well, yea I do need prototype with common ui and enhanced input working together. I can push it into current editor project, but it does not have any normal game in it, so how valid will it be as prototype?
+Its irrelevant - there is no point in doing editor without common ui, and enhanced input for the game itself is rather clear how to do.
+
 
 
 
