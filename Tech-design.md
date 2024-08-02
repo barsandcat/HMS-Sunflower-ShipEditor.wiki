@@ -147,4 +147,9 @@ Well it does not have to be player. Do objects have buitin storage for widgets??
 
 https://joyrok.com/UMG-Layouts-Tips-and-Tricks
 
+If Common UI supports controllers - then its must have plugin.
+
+How does common UI changes general approach to UI?
+
+
 
