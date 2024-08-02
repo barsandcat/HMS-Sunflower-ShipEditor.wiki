@@ -153,7 +153,12 @@ How does common UI changes general approach to UI?
 
 Well, Common UI actually duplicates functionality of enhanced input to some extent. But there is experimental support for their combination.
 
-Common UI elements have concept of being active - i.e. reviving input. So just like salte widget common ui widgets form a tree, and route input to higher z order elements, plus input is filtered only to active widgets - combination of both concepts makes implementing sane ui behavior easy. 
+Common UI elements have concept of being active - i.e. reviving input. So just like salte widget common ui widgets form a tree, and route input to higher z order elements, plus input is filtered only to active widgets - combination of both concepts makes implementing sane ui behavior easy.
+
+Common UI injects itself into input chain very high up - at CommonGameViewportClient - before enchanced input.
+Well there is a way since 5.2 to marry them together.
+Despite Common UI being higher that enchanced input, they do allow you to create IMC that is then used by common UI. Its fucking cumbersome, but may be usable enough (after all there is limited ammount of actions you need in game, so pain will be limited).
+
 
 
 
