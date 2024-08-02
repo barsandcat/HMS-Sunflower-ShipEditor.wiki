@@ -151,5 +151,7 @@ If Common UI supports controllers - then its must have plugin.
 
 How does common UI changes general approach to UI?
 
+Well, Common UI actually duplicates functionality of enchanced input to some extent. But there is experimental support for their combination.
+
 
 
