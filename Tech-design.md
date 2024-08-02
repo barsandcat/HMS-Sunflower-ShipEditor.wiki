@@ -151,7 +151,9 @@ If Common UI supports controllers - then its must have plugin.
 
 How does common UI changes general approach to UI?
 
-Well, Common UI actually duplicates functionality of enchanced input to some extent. But there is experimental support for their combination.
+Well, Common UI actually duplicates functionality of enhanced input to some extent. But there is experimental support for their combination.
+
+Common UI elements have concept of being active - i.e. reviving input. So just like salte widget common ui widgets form a tree, and route input to higher z order elements, plus input is filtered only to active widgets - combination of both concepts makes implementing sane ui behavior easy. 
 
 
 
