@@ -162,6 +162,8 @@ Despite Common UI being higher that enchanced input, they do allow you to create
 Well, yea I do need prototype with common ui and enhanced input working together. I can push it into current editor project, but it does not have any normal game in it, so how valid will it be as prototype?
 Its irrelevant - there is no point in doing editor without common ui, and enhanced input for the game itself is rather clear how to do.
 
+Step 1 just follow Common UI quick start guide. 
+
 
 
 
