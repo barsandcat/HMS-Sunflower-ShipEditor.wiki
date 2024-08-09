@@ -162,7 +162,16 @@ Despite Common UI being higher that enchanced input, they do allow you to create
 Well, yea I do need prototype with common ui and enhanced input working together. I can push it into current editor project, but it does not have any normal game in it, so how valid will it be as prototype?
 Its irrelevant - there is no point in doing editor without common ui, and enhanced input for the game itself is rather clear how to do.
 
-Step 1 just follow Common UI quick start guide. 
+Step 1 just follow Common UI quick start guide.
+
+What exactly this guide is doing?
+
+1. Viewport Input Routing Setup: Set your Game Viewport Client Class to CommonGameViewportClient. That is needed to intercept input.
+2. Creating an Input Action Data Table: This contains definitions of actions and their binding to buttons.
+3. Default Navigation Action Setup: Declares back and click actions... Clearly is an injection\connecting to some thing. To what exactly? What is "cardinal" input system  in Unreal Engine?
+
+"The designated Click button substitutes for mouse clicks when highlighting buttons or other interactable elements, and the designated Back button is universally used for navigating backward from your current menu to a previous one."
+Does not make much sense!
 
 
 
