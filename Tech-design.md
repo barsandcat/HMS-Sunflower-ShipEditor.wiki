@@ -199,4 +199,12 @@ Cardinal navigation is a must have.
 Its generic system that implements behaviours like you pressing down in a list, and focus jumping to the top of the list, because that was last element.
 Or obvious forward and back - actions. 
 
+MVP Common UI
+
+1. Input interception - done
+2. Action definitions - there is ready to use table
+3. Setup cardinal navigation - how do you test it?
+4. Setup keyboard and mouse as input for windows os - where do I get mouse and keys images?
+5. Redo current widgets using common ui widgets
+6. Find styles for common ui
 
