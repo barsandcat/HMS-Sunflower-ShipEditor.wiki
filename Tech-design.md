@@ -204,7 +204,7 @@ MVP Common UI
 1. Input interception - done
 2. Action definitions - there is ready to use table
 3. Setup cardinal navigation - how do you test it?
-4. Setup keyboard and mouse as input for windows os - where do I get mouse and keys images?
+4. Setup keyboard and mouse as input for windows os - where do I get mouse and keys images? Lol: https://thoseawesomeguys.com/prompts/ there all of them
 5. Redo current widgets using common ui widgets
 6. Find styles for common ui
 
