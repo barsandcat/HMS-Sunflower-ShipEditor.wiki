@@ -173,6 +173,21 @@ What exactly this guide is doing?
 "The designated Click button substitutes for mouse clicks when highlighting buttons or other interactable elements, and the designated Back button is universally used for navigating backward from your current menu to a previous one."
 Does not make much sense!
 
+4. Controller Data Binding (Platform-Specific UI Elements)
+This is UI input representation settings. What to draw to inform user what he has to press in order to do specific stuff.
+It is per platform, per input type (input type is mouse+keyboard, game pad type, touch)
+
+Project settings, common input settings refers to this asset.
+
+5. Common UI Widget Library and Widget Styling
+
+UMG has styles, but common UI uses its own style assets - for its own widgets.
+Common UI styles can be assigned directly to widgets. 
+
+You can set "teplated" style in project settings, that will act as default style, if it is not set in widget.
+
+6. Default Throbber - an cursor to show during loading?
+7. Default image resource asset - "NO TEXTURE" for assets absent or loaded?
 
 
 
