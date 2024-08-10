@@ -192,5 +192,11 @@ You can set "teplated" style in project settings, that will act as default style
 More info about common ui\slate input routing
 https://dev.epicgames.com/documentation/en-us/unreal-engine/input-fundamentals-for-commonui-in-unreal-engine
 
+Ho ho.
+
+Cardinal navigation is a must have.
+
+Its generic system that implements behaviours like you pressing down in a list, and focus jumping to the top of the list, because that was last element.
+Or obvious forward and back - actions. 
 
 
