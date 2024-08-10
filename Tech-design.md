@@ -189,5 +189,8 @@ You can set "teplated" style in project settings, that will act as default style
 6. Default Throbber - an cursor to show during loading?
 7. Default image resource asset - "NO TEXTURE" for assets absent or loaded?
 
+More info about common ui\slate input routing
+https://dev.epicgames.com/documentation/en-us/unreal-engine/input-fundamentals-for-commonui-in-unreal-engine
+
 
 
