@@ -208,3 +208,18 @@ MVP Common UI
 5. Redo current widgets using common ui widgets
 6. Find styles for common ui
 
+
+Well, there is common text, but no common button.
+
+This may help:
+
+I might not be correct but this is how I think it works. In your image I see your widget is named HUD_Field. If you want this to be the HUD where you display elements like buttons or text, this should be a CommonActivatableWidget with a Canvas onto which you place UI elements.
+
+To create a Common Button, you need a BP that inherits from CommonButtonBase. Inside that BP all you need to add is a regular Button and Text to it if desired. You can find that in the Palette by twirling down "Common" or just searching for the elements in the search bar.
+
+Back in your HUD Widget, you should see your newly created Common Button under "Common" in the Palette window. Add it like a regular button to your HUD's Canvas.
+
+Looks like I will have to create style for ui my self.
+https://medium.com/mighty-bear-games/how-to-find-a-ui-theme-for-your-game-3dc7ce3599fb
+
+
