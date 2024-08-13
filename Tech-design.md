@@ -232,3 +232,21 @@ Still MVP needs to be done first.
 How to build button in common ui properly? Omg Lyra uses common ui!
 How to use common ui! https://www.youtube.com/watch?v=1wvHRJANOto
 
+For button and style I probably have to create my own c++ button class. (Or just copy lyras).
+
+Anatomy of lyra button:
+
+W_LyraButton
+  Handles style
+  Handles\tweaks aligment
+  Stores progress for hold  
+ULyraButtonBase
+  Adds text
+ULyraButtonBase << common ui we can use this
+
+And that is probably the simplest one. There is menu button, tab button - they handle animations and sounds, and support styles and hold progress.
+  
+  
+
+
+
