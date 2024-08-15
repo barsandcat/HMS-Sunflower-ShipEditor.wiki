@@ -251,6 +251,18 @@ Styles and input support are what I am interested in.
 Another useful tool - Debug - Widget reflector.
 
 CommonActionBoundButton - special button that is used by the common action bar is suspect. Do I need action bar? Sort of - but hovering near cursor.
+
+Lyra uses one layout for entire game. This layout is basically z order of stuff:
+* Game layer stack
+* Game menu stack
+* Menu layer stack
+* Popup stack
+Stack - activate able widgets stack
+
+Still it does not help with mvp.
+
+What is actually UI. Where is the border between game and ui?
+
   
   
 
