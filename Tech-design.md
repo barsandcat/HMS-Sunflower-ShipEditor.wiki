@@ -245,6 +245,10 @@ ULyraButtonBase
 ULyraButtonBase << common ui we can use this
 
 And that is probably the simplest one. There is menu button, tab button - they handle animations and sounds, and support styles and hold progress.
+
+Styles and input support are what I am interested in.
+
+Another useful tool - Debug - Widget reflector.
   
   
 
