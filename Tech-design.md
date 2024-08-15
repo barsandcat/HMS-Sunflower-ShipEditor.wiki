@@ -249,6 +249,8 @@ And that is probably the simplest one. There is menu button, tab button - they h
 Styles and input support are what I am interested in.
 
 Another useful tool - Debug - Widget reflector.
+
+CommonActionBoundButton - special button that is used by the common action bar is suspect. Do I need action bar? Sort of - but hovering near cursor.
   
   
 
