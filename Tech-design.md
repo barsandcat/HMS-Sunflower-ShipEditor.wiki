@@ -259,6 +259,8 @@ Lyra uses one layout for entire game. This layout is basically z order of stuff:
 * Popup stack
 Stack - activate able widgets stack
 
+That actually all in common game plugin.
+
 Still it does not help with mvp.
 
 What is actually UI. Where is the border between game and ui?
