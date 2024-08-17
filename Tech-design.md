@@ -268,7 +268,7 @@ What is actually UI. Where is the border between game and ui?
 Lyra plugins of interest:
 Common Conversation
 
-This 3 have package on them and edit? Why?
+This 3 have package on them and edit? Why? 
 UIExtension
 CommonGame
 CommonLoadingScreen
@@ -277,6 +277,9 @@ GameSettings
 Game Subtitles
 
 Pocket Worlds
+
+They are shipped with lyra only. But, I can import them in my project:
+https://dev.epicgames.com/documentation/fr-fr/unreal-engine/common-user-plugin-in-unreal-engine-for-lyra-sample-game
 
   
   
