@@ -280,6 +280,7 @@ Pocket Worlds
 
 They are shipped with lyra only. But, I can import them in my project:
 https://dev.epicgames.com/documentation/fr-fr/unreal-engine/common-user-plugin-in-unreal-engine-for-lyra-sample-game
+Just copy and enable
 
   
   
