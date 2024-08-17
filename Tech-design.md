@@ -265,6 +265,19 @@ Still it does not help with mvp.
 
 What is actually UI. Where is the border between game and ui?
 
+Lyra plugins of interest:
+Common Conversation
+
+This 3 have package on them and edit? Why?
+UIExtension
+CommonGame
+CommonLoadingScreen
+CommonUser
+GameSettings
+Game Subtitles
+
+Pocket Worlds
+
   
   
 
