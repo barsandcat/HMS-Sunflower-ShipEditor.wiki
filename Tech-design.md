@@ -316,6 +316,8 @@ https://x157.github.io/UE5/LyraStarterGame/Experience/
 
 Yea... Kind of. Can we do away with game mode?
 
+Yea, game mode can be associated with level.
+
   
 
 
