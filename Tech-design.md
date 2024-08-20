@@ -324,7 +324,7 @@ Some intermediate layer that uses it and exposes to blue prints, that are used b
 
 Game mode manages our ship editor - class that wraps ship editor format. You can add modules to it at discrete coordiantes, it can undo\redo, you can delete modules etc.
 
-Game mode creates ui for ship editor as well and binds them together. Editor ui widget stores current edit state.
+Game mode creates ui for ship editor as well and binds them together. Editor ui widget stores current edit state. Game mode can actually be a middle man in all of communication between ui and editor. Its not even and editor per se it a ShipDesign?
 
 How does this ui widget interacts with lyras like stack?
 
