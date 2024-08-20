@@ -322,6 +322,18 @@ Nice, now game part can be totaly in c++ - with no hints of blueprint support.
 
 Some intermediate layer that uses it and exposes to blue prints, that are used by widgets.
 
+Game mode manages our ship editor - class that wraps ship editor format. You can add modules to it at discrete coordiantes, it can undo\redo, you can delete modules etc.
+
+Game mode creates ui for ship editor as well and binds them together. Editor ui widget stores current edit state.
+
+How does this ui widget interacts with lyras like stack?
+
+Well it should be below it.
+
+Who then manages and creates lyras like stack?
+
+How it is done in lyra?
+
   
 
 
