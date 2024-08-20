@@ -283,7 +283,39 @@ https://dev.epicgames.com/documentation/fr-fr/unreal-engine/common-user-plugin-i
 Just copy and enable
 
 https://x157.github.io/UE5/LyraStarterGame/Plugins/
-  
+
+Question is half the answer.
+
+So, this edit state I have, does belongs to view or to the model? To the game or the ui?
+
+So pure ui vs pure game is simple. Game does not know about ui, ui does not know about the game, initialization just binds events together. Perfect.
+
+But what if we have some thing more complicated involving user input and ui - like drag and drop. Drag and drop sure knows about ui.
+Still does not know a shit about game actually.
+
+Well if our edit state is a ui - then it should live in the screen. Which ok, i suppose.
+
+Then we need actual blue print code that is not a ui. What its functions should be?
+
+* Saving and loading.
+* Structural post processing.
+* Undo
+* Rendering the ship
+* Calculating stats
+
+That shit can not live in the screen, so we need some kind of system for it.
+Here is the shit that bothers me.
+Do we need an istance of editor system in game?
+Yea.
+All the time?
+No.
+It needs special level.
+Yea.
+Almost like game mode. Or maybe a lyras "experience"?
+https://x157.github.io/UE5/LyraStarterGame/Experience/
+
+Yea... Kind of. Can we do away with game mode?
+
   
 
 
