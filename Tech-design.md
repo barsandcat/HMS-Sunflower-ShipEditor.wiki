@@ -318,6 +318,10 @@ Yea... Kind of. Can we do away with game mode?
 
 Yea, game mode can be associated with level.
 
+Nice, now game part can be totaly in c++ - with no hints of blueprint support.
+
+Some intermediate layer that uses it and exposes to blue prints, that are used by widgets.
+
   
 
 
